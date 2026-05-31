@@ -1,0 +1,6 @@
+{
+  "name": "Pengaduan LMS SMKN 3 Soppeng",
+  "description": "Aplikasi form pengaduan masalah status akun dan mata pelajaran LMS SMKN 3 Soppeng dengan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
